@@ -5,8 +5,9 @@
 ## 最新版本
 
 - [稀饭爸爸 0.5.0](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/Xifan-DadPet-Setup-0.5.0.exe)
-- [稀饭妈妈 0.1.0](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/Xifan-MomPet-Setup-0.1.0.exe)
-- [SHA-256 校验文件](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/SHA256SUMS-0.5.0.txt)
+- [稀饭妈妈 0.2.0](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/mom-v0.2.0/Xifan-MomPet-Setup-0.2.0.exe)
+- [SHA-256 校验文件（稀饭爸爸 0.5.0）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/SHA256SUMS-0.5.0.txt)
+- [SHA-256 校验文件（稀饭妈妈 0.2.0）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/mom-v0.2.0/SHA256SUMS-mom-0.2.0.txt)
 
 两个版本可以单独安装，也可以同时运行。
 
