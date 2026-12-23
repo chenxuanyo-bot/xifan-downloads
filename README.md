@@ -2,21 +2,20 @@
 
 本仓库只用于发布稀饭桌宠（Windows 64 位）正式安装包与校验文件，不包含产品源码。
 
-## 最新版本：稀饭桌宠 2.0.0 家庭合集版（超轻量二合一）
+## 最新版本：稀饭桌宠 2.1.0 家庭合集版（超轻量二合一）
 
-爸爸和妈妈现已升级为全新原生超轻量桌面程序，安装包体积仅 **`17.5 MB`**（较 1.0.0 缩减约 85%），只需安装一次即可按需单开或同屏双开陪伴。
+爸爸和妈妈二合一原生超轻量桌面程序，安装包体积仅 **`18.2 MB`**，新增全局四向贴边探头退让与暖米色统一界面，只需安装一次即可按需单开或同屏双开陪伴。
 
-- **安装包下载**：[Xifan-FamilyPet-Setup-2.0.0.exe](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.0.0/Xifan-FamilyPet-Setup-2.0.0.exe)（`17.5 MB`）
-- **SHA-256 校验文件**：[SHA256SUMS-family-2.0.0.txt](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.0.0/SHA256SUMS-family-2.0.0.txt)
-- **Release 页面**：[family-v2.0.0](https://github.com/chenxuanyo-bot/xifan-downloads/releases/tag/family-v2.0.0)
-- **SHA-256**：`B5D7B60DB744840ACE250E1EE48972C3279EC8ECB8E8280DF54E1E24F44F0E9C`
+- **安装包下载**：[Xifan-FamilyPet-Setup-2.1.0.exe](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.1.0/Xifan-FamilyPet-Setup-2.1.0.exe)（`18.2 MB`）
+- **SHA-256 校验文件**：[SHA256SUMS-family-2.1.0.txt](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.1.0/SHA256SUMS-family-2.1.0.txt)
+- **Release 页面**：[family-v2.1.0](https://github.com/chenxuanyo-bot/xifan-downloads/releases/tag/family-v2.1.0)
+- **SHA-256**：`9F314C0B0BBEF587FFA59A7754A8CF8D01ACA87918CDEEF1842B9405E0824D19`
 
-### 2.0.0 更新亮点
-- **全新超轻量架构**：切换至系统原生 WebView2 引擎，安装包从 `116.8 MB` 大幅瘦身至 **`17.5 MB`**，运行更轻快，全部陪伴动画与离线能力完整保留。
-- **提醒设置更精简清晰**：喝水、起身活动、晚安睡觉、次日醒来与自定义倒计时均改为简洁直填输入框；面板顶部补齐爸妈双头像，托盘升级为双人图标；右键与托盘菜单底部显示版本号。
-- **异构高分屏双屏丝滑优化**：采用 Windows 原生拖动与全局物理坐标，跨不同缩放比例的双屏拖动零跳闪；在第二屏右键呼出「提醒设置...」直接在当前屏幕居中弹出。
-- **双宠独立尺寸与组合体验升级**：爸爸与妈妈可各自独立设置大 / 中 / 小尺寸互不联动；拖近组合时直接在目标桌宠处呈现，解除组合后自然并排停靠。
-- **旧版无损升级**：安装时自动清理旧版残留并保留 `%APPDATA%` 全部历史配置，无缝继承原位置、尺寸、互动记录、提醒设置与睡眠状态；桌面继续保留「稀饭爸爸」「稀饭妈妈」两个独立图标。
+### 2.1.0 更新亮点
+- **全局四向贴边探头退让**：全屏看视频、玩游戏或演示时按显示器自动贴边探头避让，退出全屏自动滑回；平时拖到屏幕左/右/顶/底边松手也可手动贴边探头，双宠同侧自动错开，点击滑回或按住拖出；退让期静默不扰，自定义倒计时照常提醒，晚安睡觉提醒任何情况都保留。
+- **暖米色全新统一界面**：桌宠右键与系统托盘升级为暖米色圆角悬浮菜单，大小与临时勿扰采用侧边独立二级小窗；「提醒设置...」升级为钝角无边框暖色卡片窗，彻底告别顶部黑边。
+- **气泡零压头与拖动彻底稳定**：大 / 中 / 小三档尺寸动态贴合人物真实头顶位置，彻底消除气泡压头；采用原生无锁拖动机制，修复连续切换大小后无法拖动的问题。
+- **旧版无损升级**：安装时自动覆盖升级并完整保留 `%APPDATA%` 全部历史配置，无缝继承原位置、尺寸、互动记录、提醒设置与睡眠状态；桌面继续保留「稀饭爸爸」「稀饭妈妈」两个独立图标。
 
 ## 系统要求与安装提示
 
@@ -27,8 +26,9 @@
 
 ## 历史版本归档
 
-（已被上方 `2.0.0` 家庭合集版取代，仅供存档参考）
+（已被上方 `2.1.0` 家庭合集版取代，仅供存档参考）
 
+- [稀饭桌宠 2.0.0 家庭合集版](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.0.0/Xifan-FamilyPet-Setup-2.0.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.0.0/SHA256SUMS-family-2.0.0.txt)
 - [稀饭桌宠 1.0.0 家庭合集版（Electron）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v1.0.0/Xifan-FamilyPet-Setup-1.0.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v1.0.0/SHA256SUMS-family-1.0.0.txt)
 - [稀饭爸爸 0.5.0（旧独立版）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/Xifan-DadPet-Setup-0.5.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/SHA256SUMS-0.5.0.txt)
 - [稀饭妈妈 0.2.0（旧独立版）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/mom-v0.2.0/Xifan-MomPet-Setup-0.2.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/mom-v0.2.0/SHA256SUMS-mom-0.2.0.txt)
