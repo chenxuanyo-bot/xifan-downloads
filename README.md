@@ -9,7 +9,7 @@
 - **安装包下载**：[Xifan-FamilyPet-Setup-2.1.0.exe](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.1.0/Xifan-FamilyPet-Setup-2.1.0.exe)（`18.2 MB`）
 - **SHA-256 校验文件**：[SHA256SUMS-family-2.1.0.txt](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.1.0/SHA256SUMS-family-2.1.0.txt)
 - **Release 页面**：[family-v2.1.0](https://github.com/chenxuanyo-bot/xifan-downloads/releases/tag/family-v2.1.0)
-- **SHA-256**：`9F314C0B0BBEF587FFA59A7754A8CF8D01ACA87918CDEEF1842B9405E0824D19`
+- **SHA-256**：`02D30149D622D1A3DEC55BBDC22E12DB6074D6E3148DB158DC2592CDD4AA8149`
 
 ### 2.1.0 更新亮点
 - **全局四向贴边探头退让**：全屏看视频、玩游戏或演示时按显示器自动贴边探头避让，退出全屏自动滑回；平时拖到屏幕左/右/顶/底边松手也可手动贴边探头，双宠同侧自动错开，点击滑回或按住拖出；退让期静默不扰，自定义倒计时照常提醒，晚安睡觉提醒任何情况都保留。
