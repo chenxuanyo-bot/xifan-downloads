@@ -33,7 +33,7 @@
 - [稀饭桌宠 2.1.0 家庭合集版](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.1.0/Xifan-FamilyPet-Setup-2.1.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.1.0/SHA256SUMS-family-2.1.0.txt)
 - [稀饭桌宠 2.0.0 家庭合集版](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.0.0/Xifan-FamilyPet-Setup-2.0.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.0.0/SHA256SUMS-family-2.0.0.txt)
 - [稀饭桌宠 1.0.0 家庭合集版（Electron）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v1.0.0/Xifan-FamilyPet-Setup-1.0.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v1.0.0/SHA256SUMS-family-1.0.0.txt)
-- [稀饭爸爸 0.5.0（旧独立版）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/Xifan-DadPet-Setup-0.5.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/SHA256SUMS-family-0.5.0.txt)
+- [稀饭爸爸 0.5.0（旧独立版）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/Xifan-DadPet-Setup-0.5.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/v0.5.0/SHA256SUMS-0.5.0.txt)
 - [稀饭妈妈 0.2.0（旧独立版）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/mom-v0.2.0/Xifan-MomPet-Setup-0.2.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/mom-v0.2.0/SHA256SUMS-mom-0.2.0.txt)
 
 官网：[https://xifanbaba.com/download/](https://xifanbaba.com/download/)
