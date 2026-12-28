@@ -2,20 +2,20 @@
 
 本仓库只用于发布稀饭桌宠（Windows 64 位）正式安装包、校验文件与自动升级版本清单，不包含产品源码。
 
-## 最新版本：稀饭桌宠 2.2.0 家庭合集版（超轻量二合一）
+## 最新版本：稀饭桌宠 2.2.1 家庭合集版（超轻量二合一）
 
-爸爸和妈妈二合一原生超轻量桌面程序，安装包体积仅 **`21.3 MB`**，新增**听歌 K 歌双宠演唱会歌词互动**与**软件一键自动升级**，只需安装一次即可按需单开或同屏双开陪伴。
+爸爸和妈妈二合一原生超轻量桌面程序，安装包体积仅 **`21.3 MB`**，支持**听歌 K 歌双宠演唱会歌词互动**与**软件一键自动升级**，只需安装一次即可按需单开或同屏双开陪伴。
 
-- **安装包下载**：[Xifan-FamilyPet-Setup-2.2.0.exe](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.0/Xifan-FamilyPet-Setup-2.2.0.exe)（`21.3 MB`）
-- **SHA-256 校验文件**：[SHA256SUMS-family-2.2.0.txt](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.0/SHA256SUMS-family-2.2.0.txt)
+- **安装包下载**：[Xifan-FamilyPet-Setup-2.2.1.exe](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.1/Xifan-FamilyPet-Setup-2.2.1.exe)（`21.3 MB`）
+- **SHA-256 校验文件**：[SHA256SUMS-family-2.2.1.txt](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.1/SHA256SUMS-family-2.2.1.txt)
 - **自动升级清单**：[latest.json](https://raw.githubusercontent.com/chenxuanyo-bot/xifan-downloads/main/latest.json)
-- **Release 页面**：[family-v2.2.0](https://github.com/chenxuanyo-bot/xifan-downloads/releases/tag/family-v2.2.0)
-- **SHA-256**：`DFF6DC147C405C945171DFAD8470AEFE406C6A5605D5CF49370C809BF6D89849`
+- **Release 页面**：[family-v2.2.1](https://github.com/chenxuanyo-bot/xifan-downloads/releases/tag/family-v2.2.1)
+- **SHA-256**：`BF179764EFFFE69EE9242F0D5C7C62AF958BE961EADDB3ADA4CCB11981A52753`
 
-### 2.2.0 更新亮点
-- **听歌 K 歌双宠演唱会互动**：电脑听歌时，爸爸与妈妈换上舞台装开唱——每 4 句自动轮流主唱并弹出暖舞台歌词气泡，另一位按屏幕实时方位精准指向主唱打拍；前奏、大间奏与尾奏自动轻摇伴舞，非歌词信息行不误触唱歌。右键「听歌 K 歌」子菜单支持开关、从头对拍及 ±1 秒微调。
-- **新版本自动检测与一键静默升级**：右键与系统托盘菜单新增「检查更新」入口，自动优先连接官网并回退本公开下载仓，支持流式下载、SHA-256 完整性校验与一键静默覆盖重启升级。
-- **体验与稳定性优化**：优化桌面顶部高位摆放防误触躲避逻辑，合并 Win11 右键菜单完整自适应展示优化。
+### 2.2.1 更新亮点
+- **修复部分 Win11 网易云音乐等 K 歌不自动切换与不跟唱问题**：新增系统混音器发声检测与音乐窗口歌名识别双重兜底机制，即使播放器未上报系统媒体广播或最小化到托盘，也能稳定换装跟唱（仅匹配音乐播放器，刷网页/看视频绝不误触发）。
+- **听歌 K 歌双宠演唱会互动**：电脑听歌时，爸爸与妈妈换上舞台装开唱——每 4 句自动轮流主唱并弹出暖舞台歌词气泡，另一位按屏幕实时方位精准指向主唱打拍；前奏、大间奏与尾奏自动轻摇伴舞。右键「听歌 K 歌」子菜单支持开关、从头对拍及 ±1 秒微调。
+- **新版本自动检测与一键静默升级**：右键与系统托盘菜单支持「检查更新」，优先连接官网并自动回退本公开下载仓，支持流式下载、SHA-256 完整性校验与一键静默覆盖重启升级。
 - **旧版无损升级**：安装时自动覆盖升级并完整保留 `%APPDATA%` 全部历史配置，无缝继承原位置、尺寸、互动记录、提醒设置与睡眠状态；桌面继续保留「稀饭爸爸」「稀饭妈妈」两个独立图标。
 
 ## 系统要求与安装提示
@@ -28,8 +28,9 @@
 
 ## 历史版本归档
 
-（已被上方 `2.2.0` 家庭合集版取代，仅供存档参考）
+（已被上方 `2.2.1` 家庭合集版取代，仅供存档参考）
 
+- [稀饭桌宠 2.2.0 家庭合集版](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.0/Xifan-FamilyPet-Setup-2.2.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.0/SHA256SUMS-family-2.2.0.txt)
 - [稀饭桌宠 2.1.0 家庭合集版](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.1.0/Xifan-FamilyPet-Setup-2.1.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.1.0/SHA256SUMS-family-2.1.0.txt)
 - [稀饭桌宠 2.0.0 家庭合集版](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.0.0/Xifan-FamilyPet-Setup-2.0.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.0.0/SHA256SUMS-family-2.0.0.txt)
 - [稀饭桌宠 1.0.0 家庭合集版（Electron）](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v1.0.0/Xifan-FamilyPet-Setup-1.0.0.exe) · [SHA-256 校验](https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v1.0.0/SHA256SUMS-family-1.0.0.txt)
