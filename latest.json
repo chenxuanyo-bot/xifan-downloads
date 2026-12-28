@@ -1,13 +1,13 @@
 {
-  "version": "2.2.0",
-  "tag": "family-v2.2.0",
-  "installerUrl": "https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.0/Xifan-FamilyPet-Setup-2.2.0.exe",
+  "version": "2.2.1",
+  "tag": "family-v2.2.1",
+  "installerUrl": "https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.1/Xifan-FamilyPet-Setup-2.2.1.exe",
   "mirrors": [],
-  "sha256": "DFF6DC147C405C945171DFAD8470AEFE406C6A5605D5CF49370C809BF6D89849",
-  "sizeBytes": 22370904,
+  "sha256": "BF179764EFFFE69EE9242F0D5C7C62AF958BE961EADDB3ADA4CCB11981A52753",
+  "sizeBytes": 22379093,
   "notes": [
-    "新增双宠听歌 K 歌歌词互动：每 4 句自动轮流主唱，搭档 6 向精准指向打拍，间奏自动轻摇",
-    "新增软件新版本自动检测与一键静默升级（先查官网再回退 GitHub，SHA-256 强制校验）",
-    "优化桌面高位摆放防误触躲避逻辑与右键菜单展示体验"
+    "修复部分 Windows 11 电脑上网易云音乐等播放器未上报系统媒体广播时，听歌 K 歌不自动切换与不跟唱的问题",
+    "新增系统混音器发声检测与音乐窗口歌名识别双重兜底机制，最小化到托盘也能稳定跟唱",
+    "保留双宠每 4 句轮唱、6 向精准指向与间奏轻摇体验，支持软件内一键静默升级"
   ]
 }
