@@ -1,13 +1,14 @@
 {
-  "version": "2.2.1",
-  "tag": "family-v2.2.1",
-  "installerUrl": "https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.1/Xifan-FamilyPet-Setup-2.2.1.exe",
+  "version": "2.2.2",
+  "tag": "family-v2.2.2",
+  "installerUrl": "https://github.com/chenxuanyo-bot/xifan-downloads/releases/download/family-v2.2.2/Xifan-FamilyPet-Setup-2.2.2.exe",
   "mirrors": [],
-  "sha256": "BF179764EFFFE69EE9242F0D5C7C62AF958BE961EADDB3ADA4CCB11981A52753",
-  "sizeBytes": 22379093,
+  "sha256": "6332CC633776C2E0DF61E52670AEE0EE473201E810E3B05E2EDDDF2A338DACE5",
+  "sizeBytes": 22747605,
   "notes": [
-    "修复部分 Windows 11 电脑上网易云音乐等播放器未上报系统媒体广播时，听歌 K 歌不自动切换与不跟唱的问题",
-    "新增系统混音器发声检测与音乐窗口歌名识别双重兜底机制，最小化到托盘也能稳定跟唱",
-    "保留双宠每 4 句轮唱、6 向精准指向与间奏轻摇体验，支持软件内一键静默升级"
+    "全新精简清爽版右键与托盘菜单：显示桌宠升级为长方形钝角双头像彩色/黑白开关、桌宠大中小改为并排三按钮且点击不关菜单，原「听歌 K 歌」更名为「伴听模式」，新增「饭爸的游戏」直达入口，一级菜单与提醒设置窗面积缩小约 20% 且字号不变",
+    "妈妈伴听套图按高马尾经典形象全面重绘，新增爸爸高举话筒嗨唱打 Call 与妈妈单手举高挥手伴舞，双人间奏自动加入四向指向齐舞",
+    "优化伴听指向互动节奏（半数轮次触发、每次最多指 2 句），其余时间自然摇摆伴舞",
+    "彻底修复 Windows 11 开启“放大文字”导致的菜单裁切、点击面积偏小误触桌面及妈妈长歌词气泡压头问题"
   ]
 }
